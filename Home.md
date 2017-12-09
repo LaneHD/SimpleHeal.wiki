@@ -2,3 +2,4 @@
 
 This Plugin is coded by LaneHD(me)!
 
+[Commands and Permissions](Commands)
